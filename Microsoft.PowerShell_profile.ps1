@@ -1,21 +1,14 @@
-oh-my-posh init pwsh --config "$env:POSH_THEMES_PATH\space.omp.json" | Invoke-Expression
-# Import the Chocolatey Profile that contains the necessary code to enable
-# tab-completions to function for `choco`.
-# Be aware that if you are missing these lines from your profile, tab completion
-# for `choco` will not function.
-# See https://ch0.co/tab-completion for details.
-$ChocolateyProfile = "$env:ChocolateyInstall\helpers\chocolateyProfile.psm1"
-if (Test-Path($ChocolateyProfile)) {
-  Import-Module "$ChocolateyProfile"
-}
-
 Set-PSReadLineOption -Colors @{
-    Command   = "#39ff88"
-    Parameter = "#60a5fa"
-    Operator  = "#ffffff"
-    Variable  = "#22d3ee"
-    String    = "#f1fa8c"
-    Number    = "#a855f7"
-    Type      = "#67e8f9"
-    Comment   = "#5c6b5c"
+    Default   = "#94D4C5"   # same as terminal foreground
+    Command   = "#7CF5A5"   # vivid green
+    Parameter = "#6CB6E8"   # soft blue
+    Operator  = "#82B5AA"   # brighter than before, still quieter than text
+    Variable  = "#4FD1E0"   # saturated cyan
+    String    = "#EBC96F"   # warm gold
+    Number    = "#E8749F"   # rose
+    Type      = "#B0ACF5"   # soft violet
+    Member    = "#BDEBDF"   # paler than the text
+    Keyword   = "#F59565"   # orange
+    Comment   = "#719C91"   # raised so it survives the transparency
+    Error     = "#ec160b"   # red
 }
