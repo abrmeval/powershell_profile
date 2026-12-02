@@ -15,7 +15,7 @@ PowerShell loads the profile at the path stored in `$PROFILE`. The usual paths a
 $PROFILE
 ```
 
-The repository's `Microsoft.PowerShell_profile.ps1` is the source intended to be linked at the active profile path. To verify the link and its target:
+The original profile path contains a symbolic link that references this repository's `Microsoft.PowerShell_profile.ps1`. To verify the link and its target:
 
 ```powershell
 Get-Item $PROFILE | Format-List FullName, LinkType, Target
