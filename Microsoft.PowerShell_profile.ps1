@@ -10,5 +10,5 @@ Set-PSReadLineOption -Colors @{
     Member    = "#BDEBDF"   # paler than the text
     Keyword   = "#F59565"   # orange
     Comment   = "#719C91"   # raised so it survives the transparency
-    Error     = "#ec160b"   # red
+    Error     = "#ec160b"   # red 
 }
