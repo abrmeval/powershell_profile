@@ -12,3 +12,6 @@ Set-PSReadLineOption -Colors @{
     Comment   = "#719C91"   # raised so it survives the transparency
     Error     = "#ec160b"   # red 
 }
+
+# Setting an ALIAS for the script to create a Symbolic Link from anywhere in PowerShell only
+Set-Alias -Name SymbolicLink -Value "D:\shell_scripts\CreateSymbolicLink.ps1"
